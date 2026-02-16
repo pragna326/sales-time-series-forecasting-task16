@@ -1,0 +1,17 @@
+Task 16 – Time Series Forecasting Report
+
+Dataset: Sales Forecasting Dataset
+Tool: Python (Colab)
+
+Steps Performed:
+- Converted date column to datetime
+- Aggregated monthly sales
+- Plotted trend and rolling mean
+- Split train/test by time
+- Applied Exponential Smoothing model
+- Generated forecast
+- Calculated MAE
+
+Outcome:
+The model successfully predicted future sales trends.
+This task demonstrates business demand forecasting.
